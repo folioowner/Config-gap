@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "config-gap-cli"
+version = "0.1.0"
+description = "Local, value-free dotenv contract checks"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["dotenv", "configuration", "cli", "developer-tools"]
+dependencies = []
+
+[project.scripts]
+config-gap = "config_gap.__main__:main"
+
+[tool.setuptools]
+packages = ["config_gap"]
